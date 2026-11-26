@@ -1,11 +1,11 @@
-# Chunklab app or a Nextjs Reactjs Prisma Tailwind Stack
+# chunklab-maker
 
-## Instalation
+CLI that scaffolds a ready-to-use **Next.js** starter with **Prisma**, authentication and **Tailwind CSS**.
 
-using npm :
+```bash
+npx chunklab-maker@latest
+cd <your-project>
+npm run dev
+```
 
-> npx chunklab-maker@latest
-
-after the installation
-
-> npm run dev
+Published on npm as [`chunklab-maker`](https://www.npmjs.com/package/chunklab-maker). The generated template lives in [`chunklab-app/`](chunklab-app).
